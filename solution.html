@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Solution | Find Your Concentration</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="top-nav">
+    <a href="index.html">&larr; Home</a>
+    <a href="takeaways.html">Takeaways</a>
+  </nav>
+
+  <main class="page">
+    <header class="title-bar">
+      <h1>Find Your Concentration</h1>
+      <p class="course">BMIS 235 &middot; Final Project</p>
+    </header>
+
+    <!-- Step 1: choose a quiz -->
+    <section id="start" class="view">
+      <p class="lead">
+        Answer questions about your interests, strengths and goals. At the end
+        you'll get your top three Gonzaga business concentrations, what each
+        one covers, and what careers it can lead to.
+      </p>
+      <div class="choice-grid">
+        <button class="big-card card-red" data-quiz="short">
+          <span class="card-label">About 2 minutes</span>
+          <span class="card-title">Quick quiz &rarr;</span>
+          <span class="card-text">10 multiple-choice questions. Good for a first look.</span>
+        </button>
+        <button class="big-card card-navy" data-quiz="long">
+          <span class="card-label">About 10 minutes</span>
+          <span class="card-title">Full quiz &rarr;</span>
+          <span class="card-text">50 statements you rate from 1 to 5. More accurate results.</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Step 2: the quiz -->
+    <section id="quiz" class="view hidden">
+      <div class="progress"><div id="progress-bar" class="progress-bar"></div></div>
+      <p id="progress-text" class="progress-text"></p>
+      <div id="quiz-body"></div>
+      <p id="quiz-error" class="error hidden"></p>
+      <div class="quiz-nav">
+        <button id="back-btn" class="btn btn-outline">&larr; Back</button>
+        <button id="next-btn" class="btn">Next &rarr;</button>
+      </div>
+    </section>
+
+    <!-- Step 3: results -->
+    <section id="results" class="view hidden">
+      <h2 class="section-heading">Your top 3 concentrations</h2>
+      <div id="results-body"></div>
+
+      <h2 class="section-heading">All your scores</h2>
+      <div id="all-scores" class="all-scores"></div>
+
+      <p class="fine-print">
+        This quiz is a starting point, not a final answer. Check the current
+        Gonzaga catalog for requirements, and talk with your advisor before
+        you declare. Pay figures are approximate U.S. median annual pay from
+        the Bureau of Labor Statistics and vary by location and experience.
+      </p>
+
+      <div class="quiz-nav">
+        <button id="restart-btn" class="btn btn-outline">Take a different quiz</button>
+        <button id="retake-btn" class="btn">Retake this quiz</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Alex Brinkley &middot; BMIS 235 Final Project &middot; Gonzaga University</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>
